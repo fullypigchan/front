@@ -9,6 +9,12 @@
 | **유형** | 팀 프로젝트 · 퍼블리싱 |
 | **담당** | 커뮤니티(Q&A 목록 · 상세 · 작성) · 마이페이지 · 헤더 |
 
+## 📊 내 기여
+
+- 팀 레포 **커밋 1위 (239개)** · 병합 PR 110개 중 **49개**
+- 대표 PR: [#5 커뮤니티 Q&A](https://github.com/gb-team-try-catch/front/pull/5) · [#20 헤더](https://github.com/gb-team-try-catch/front/pull/20) · [#76 마이페이지](https://github.com/gb-team-try-catch/front/pull/76) · [#64 회원 탈퇴](https://github.com/gb-team-try-catch/front/pull/64) · [#95 서비스 소개](https://github.com/gb-team-try-catch/front/pull/95)
+- 전체 목록: [내가 올린 PR](https://github.com/gb-team-try-catch/front/pulls?q=is%3Apr+author%3Afullypigchan+is%3Amerged) · [내 커밋](https://github.com/gb-team-try-catch/front/commits?author=fullypigchan)
+
 ## 🛠️ Tech Stack
 
 HTML · CSS · JavaScript (DOM 이벤트, Swiper.js) · Thymeleaf 연동
